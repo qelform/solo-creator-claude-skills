@@ -29,7 +29,7 @@ Both are opinionated in one direction: they refuse to invent claims, and they'll
 ### Claude Code
 
 ```bash
-git clone https://github.com/muguenelle-sys/solo-creator-claude-skills.git
+git clone https://github.com/qelform/solo-creator-claude-skills.git
 cp -r solo-creator-claude-skills/skills/* ~/.claude/skills/
 ```
 
@@ -88,7 +88,7 @@ MIT — see [`LICENSE`](LICENSE). Use them commercially, fork them, ship them in
 
 These two Skills are the free slice. The full **Solo Creator AI Toolkit** has 120 prompts across 10 categories, 10 Skills, 6 end-to-end workflows, and 4 fill-in templates:
 
-- Free starter pack (15 prompts + these 2 Skills, $0+): https://muguenelle.gumroad.com/l/solo-creator-ai-starter-pack
-- Full toolkit (120 prompts + 10 Skills, $29): https://muguenelle.gumroad.com/l/solo-creator-ai-toolkit
+- Free starter pack (15 prompts + these 2 Skills, $0+): https://qelform.gumroad.com/l/solo-creator-ai-starter-pack
+- Full toolkit (120 prompts + 10 Skills, $29): https://qelform.gumroad.com/l/solo-creator-ai-toolkit
 
 Nothing in this repo is gated, and nothing here needs the paid pack to be useful.
